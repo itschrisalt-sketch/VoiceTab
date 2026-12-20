@@ -1,0 +1,19 @@
+# Text returned by the placeholders. Supports & colour codes.
+# TAB will render these in the tab list, nametag, belowname, etc.
+# For a real speaker graphic, map a PNG to a unicode char in a resource pack
+# and put that character here (e.g. "\uE000").
+icons:
+  speaking: "&a🔊 "
+  connected: "&7🔈 "
+  muted: "&c🔇 "
+  no-voicechat: ""
+
+# Same states, but plain words for %voicetab_status%
+status:
+  speaking: "Speaking"
+  connected: "Connected"
+  muted: "Muted"
+  no-voicechat: "No voice chat"
+
+# How long (ms) after the last microphone packet a player still counts as speaking.
+speaking-timeout-ms: 350

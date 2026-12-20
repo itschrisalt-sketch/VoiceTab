@@ -1,0 +1,14 @@
+name: VoiceTab
+version: ${project.version}
+main: dev.voicetab.VoiceTab
+api-version: '1.20'
+author: you
+description: Exposes Simple Voice Chat status (connected / speaking / muted) as placeholders for the TAB plugin.
+softdepend: [voicechat, PlaceholderAPI, TAB]
+commands:
+  voicetab:
+    description: Reload VoiceTab
+    permission: voicetab.admin
+permissions:
+  voicetab.admin:
+    default: op
