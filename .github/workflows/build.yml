@@ -13,10 +13,6 @@ jobs:
           distribution: temurin
           java-version: '17'
           cache: maven
-      - name: Install PlaceholderAPI from GitHub releases
-        run: |
-          curl -fL -o papi.jar https://github.com/PlaceholderAPI/PlaceholderAPI/releases/download/2.11.6/PlaceholderAPI-2.11.6.jar
-          mvn -B install:install-file -Dfile=papi.jar -DgroupId=me.clip -DartifactId=placeholderapi -Dversion=2.11.6 -Dpackaging=jar -DgeneratePom=true
       - run: mvn -B package
       - uses: actions/upload-artifact@v4
         with:
