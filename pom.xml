@@ -24,10 +24,6 @@
       <id>maxhenkel</id>
       <url>https://maven.maxhenkel.de/repository/public</url>
     </repository>
-    <repository>
-      <id>placeholderapi</id>
-      <url>https://repo.extendedclip.com/content/repositories/placeholderapi/</url>
-    </repository>
   </repositories>
 
   <dependencies>
@@ -43,12 +39,6 @@
       <version>2.5.0</version>
       <scope>provided</scope>
     </dependency>
-    <dependency>
-      <groupId>me.clip</groupId>
-      <artifactId>placeholderapi</artifactId>
-      <version>2.11.6</version>
-      <scope>provided</scope>
-    </dependency>
   </dependencies>
 
   <build>
@@ -59,5 +49,16 @@
         <filtering>true</filtering>
       </resource>
     </resources>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-jar-plugin</artifactId>
+        <configuration>
+          <excludes>
+            <exclude>me/clip/**</exclude>
+          </excludes>
+        </configuration>
+      </plugin>
+    </plugins>
   </build>
 </project>
